@@ -1,10 +1,4 @@
 ---
-title: "Site maintenance note"
-date: "2026-12-11"
-slug: "../../content/blog/its-time-to-kill-god-mode"
----
-
----
 title: "It’s Time to Kill God Mode"
 date: "2026-04-23"
 slug: "its-time-to-kill-god-mode"
